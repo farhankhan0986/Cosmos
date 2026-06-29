@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 60 pnpm dev)",
+      "Read(//tmp/**)",
+      "Bash(break)"
+    ]
+  }
+}
