@@ -27,6 +27,7 @@ const GROUPS: { group: string; worlds: World[] }[] = [
     worlds: [
       { label: "Sun", href: "/sun", tag: "Our Star · Sol", icon: Sun },
       { label: "Earth", href: "/earth", tag: "The Pale Blue Dot", icon: Globe },
+      { label: "Mars", href: "/mars", tag: "The Red Planet", icon: Globe },
     ],
   },
   {

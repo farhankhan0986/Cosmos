@@ -44,6 +44,14 @@
   --color-corona: #ffd98a;
   --color-plasma: #ff6a1a;
 
+  /* Mars palette  rust, dust, ice, canyon shadow */
+  --color-mars: #c1440e;
+  --color-mars-deep: #7a1e00;
+  --color-mars-bright: #e8683a;
+  --color-mars-dust: #d4886a;
+  --color-mars-ice: #c8dce8;
+  --color-mars-shadow: #3d1508;
+
   /* Type */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -171,6 +179,27 @@
   50% {
     opacity: 1;
     transform: scale(1.05);
+  }
+}
+
+/* Mars: a slow, barely-perceptible dust-storm shimmer across the globe. */
+@keyframes mars-dust {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.8;
+    transform: scale(1.03);
+  }
+}
+
+/* Mars: surface strip scrolls like earth-spin but slower (longer day analog). */
+@keyframes mars-spin {
+  to {
+    transform: translateX(-50%);
   }
 }
 

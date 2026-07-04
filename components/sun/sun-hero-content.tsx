@@ -45,7 +45,7 @@ export function SunHeroContent() {
       {/* Eyebrow  a quiet scientific tag */}
       <motion.p
         variants={fadeUp}
-        className="mb-8 flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.34em] text-mist-dim"
+        className="mb-8 flex items-center gap-3 font-mono text-[0.7rem] uppercase tracking-[0.34em] text-white"
       >
         <span
           className="inline-block h-1.5 w-1.5 rounded-full bg-solar"
@@ -71,7 +71,7 @@ export function SunHeroContent() {
       {/* Subtitle */}
       <motion.p
         variants={fadeUp}
-        className="mt-8 max-w-xl text-pretty text-[1.02rem] leading-relaxed text-mist-dim sm:text-lg"
+        className="mt-8 max-w-xl text-pretty text-[1.02rem] leading-relaxed text-white sm:text-lg"
       >
         At the center of our Solar System burns a star so powerful that every ray
         of sunlight, every ocean current, and every breath of life on Earth

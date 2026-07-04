@@ -94,9 +94,7 @@ export function Navbar() {
 
         {/* Desktop links */}
         <ul className="hidden items-center gap-9 lg:flex">
-          <li>
-            <UniverseMenu />
-          </li>
+          <div className="flex gap-6">
           {LINKS.map((link, i) => (
             <li key={link.href}>
               <a
@@ -109,7 +107,12 @@ export function Navbar() {
                 <span className="absolute -bottom-1.5 left-0 h-px w-full origin-left scale-x-0 bg-gradient-to-r from-gold/80 to-transparent transition-transform duration-300 ease-out group-hover:scale-x-100" />
               </a>
             </li>
+            
           ))}
+          </div>
+          <div className="relative left-90">
+           <UniverseMenu />
+          </div>
         </ul>
 
         <div className="flex items-center gap-3">
