@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { ChevronDown, Globe, Orbit, Sun } from "lucide-react";
+import { ChevronDown, CircleDot, Globe, Orbit, Sun, Wind } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
@@ -28,6 +28,8 @@ const GROUPS: { group: string; worlds: World[] }[] = [
       { label: "Sun", href: "/sun", tag: "Our Star · Sol", icon: Sun },
       { label: "Earth", href: "/earth", tag: "The Pale Blue Dot", icon: Globe },
       { label: "Mars", href: "/mars", tag: "The Red Planet", icon: Globe },
+      { label: "Jupiter", href: "/jupiter", tag: "The Giant Planet", icon: CircleDot },
+      { label: "Neptune", href: "/neptune", tag: "The Ice Giant", icon: Wind },
     ],
   },
   {

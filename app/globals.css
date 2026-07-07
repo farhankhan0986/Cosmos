@@ -52,6 +52,20 @@
   --color-mars-ice: #c8dce8;
   --color-mars-shadow: #3d1508;
 
+  /* Neptune palette  ice-giant azure, indigo depths, storm shadow, icy cloud */
+  --color-neptune: #2b5ed6;
+  --color-neptune-deep: #0f1f52;
+  --color-neptune-bright: #6fa8ff;
+  --color-neptune-storm: #12234a;
+  --color-neptune-ice: #d8e8ff;
+
+  /* Jupiter palette  gas-giant cream zones, brown belts, the Great Red Spot */
+  --color-jupiter: #d9a066;
+  --color-jupiter-deep: #5c3320;
+  --color-jupiter-bright: #f3e0bb;
+  --color-jupiter-band: #a8623a;
+  --color-jupiter-red: #c1440e;
+
   /* Type */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -198,6 +212,48 @@
 
 /* Mars: surface strip scrolls like earth-spin but slower (longer day analog). */
 @keyframes mars-spin {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Neptune: the outer haze softly swells, hinting at its supersonic winds. */
+@keyframes neptune-haze {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.8;
+    transform: scale(1.03);
+  }
+}
+
+/* Neptune: cloud-band strip scrolls like earth-spin/mars-spin. */
+@keyframes neptune-spin {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Jupiter: the outer haze softly swells, hinting at its churning storms. */
+@keyframes jupiter-haze {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.8;
+    transform: scale(1.03);
+  }
+}
+
+/* Jupiter: cloud-band strip scrolls like earth-spin/mars-spin/neptune-spin. */
+@keyframes jupiter-spin {
   to {
     transform: translateX(-50%);
   }
