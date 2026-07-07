@@ -66,6 +66,13 @@
   --color-jupiter-band: #a8623a;
   --color-jupiter-red: #c1440e;
 
+  /* Venus palette  hazy golden clouds, sulfuric tint, scorched rock beneath */
+  --color-venus: #e8c887;
+  --color-venus-deep: #8a5a2b;
+  --color-venus-bright: #fff3d6;
+  --color-venus-toxic: #c9a227;
+  --color-venus-surface: #b5451f;
+
   /* Type */
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -254,6 +261,27 @@
 
 /* Jupiter: cloud-band strip scrolls like earth-spin/mars-spin/neptune-spin. */
 @keyframes jupiter-spin {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Venus: the outer haze softly swells, hinting at its thick, choking clouds. */
+@keyframes venus-haze {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.82;
+    transform: scale(1.03);
+  }
+}
+
+/* Venus: cloud strip scrolls like earth-spin/mars-spin/neptune-spin/jupiter-spin. */
+@keyframes venus-spin {
   to {
     transform: translateX(-50%);
   }
